@@ -1,0 +1,17 @@
+# PLANTILLA — no se ha creado ningún servicio. Copiar a wrangler.toml solo tras aprobación expresa.
+name = "colapola-votes"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://<usuario>.github.io"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+# Secreto (no va en el repo):  npx wrangler secret put PRESENTER_KEY

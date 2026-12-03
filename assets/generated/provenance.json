@@ -1,0 +1,386 @@
+{
+  "hero-pizza-pina": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a whole Hawaiian pizza with golden pineapple chunks, ham and bubbling mozzarella, one slice pulled away with a cheese stretch, three-quarter angle.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:03:47.889515Z"
+  },
+  "hero-empanadas-aji": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. Colombian golden crispy corn empanadas piled on brown paper, next to a small clay bowl of green aji picante sauce with chopped cilantro and onion, lime wedges, three-quarter angle.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:03:47.353626Z"
+  },
+  "hero-perro-caliente": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a loaded Colombian hot dog topped with crushed potato chips, quail eggs, melted cheese, pineapple sauce and pink sauce zigzags, side angle.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:03:50.568102Z"
+  },
+  "hero-chicharron-limon": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. three large pieces of crispy golden Colombian chicharron pork belly with puffy blistered crackling skin and visible meat layers on a small wooden board, two halved green limes, coarse salt flakes, clean uncluttered composition with empty blue backdrop behind, three-quarter angle.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T21:09:49.736427+00:00"
+  },
+  "hero-crispetas": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. two paper cups of popcorn side by side, one with shiny caramel coated popcorn and one with buttery salted white popcorn, kernels spilling, eye level.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:03:53.917362Z"
+  },
+  "hero-tamal-pan": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. an unwrapped Colombian tamal on a plate over green banana leaves, showing yellow corn dough with chunks of pork, chicken, carrot and egg inside, a crusty bread roll and a cup of hot chocolate beside it, top-down.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:13:44.246468+00:00"
+  },
+  "hero-natilla-bunuelo": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a basket of golden round fluffy Colombian bunuelos cheese fritter balls next to a plate of creamy beige natilla custard squares dusted with cinnamon, top-down.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:13:43.590211+00:00"
+  },
+  "hero-arepa-queso": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a thick round Colombian white corn arepa with grill marks, cut open horizontally and stuffed with stretchy melted white cheese, a pat of butter melting on top, on a small plate, three-quarter angle.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:13:47.841286+00:00"
+  },
+  "hero-snacks": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. an abundant spread of Colombian snacks: plantain chips, roasted peanuts, potato chips, cheese puffs and chicharrones in small bowls, top-down.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:04:03.239604Z"
+  },
+  "hero-bandeja-misteriosa": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a shiny chrome metal restaurant dome lid, completely opaque with a mirror-like reflective silver surface and a round knob on top, resting closed on a silver tray, dramatic spotlight, eye level.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:14:49.751393+00:00"
+  },
+  "hero-cabina": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. an empty modern radio broadcast studio desk with two professional broadcast microphones on boom arms, studio headphones, mixing console with glowing buttons, warm yellow and cobalt blue lighting, eye level.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:04:12.975041Z"
+  },
+  "hero-venda": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a bright yellow satin blindfold lying next to a small plate with three mystery bites covered by a napkin, top-down.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:04:16.321560Z"
+  },
+  "hero-mesa-debate": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a festive table seen from above covered with many Colombian dishes: pizza slices, empanadas, burgers, hot dogs, chicharron, arepas, popcorn and fries, top-down flat lay.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:04:21.131289Z"
+  },
+  "base-pizza": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a single whole pizza margherita with mozzarella and basil, perfectly top-down, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:04:24.832402Z"
+  },
+  "base-hamburguesa": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a single classic cheeseburger with lettuce and tomato, front view, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:04:33.503715Z"
+  },
+  "base-empanada": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. three golden crispy half-moon shaped Colombian corn empanadas arranged in a fan, top-down, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:13:52.912622+00:00"
+  },
+  "base-perro": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a single plain hot dog in a soft bun with sausage, three-quarter view, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:04:50.168503Z"
+  },
+  "base-chicharron": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a few crispy golden Colombian chicharron pork belly pieces with puffy crackling skin, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:04:53.566140Z"
+  },
+  "base-crispetas": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a red and white striped paper cup overflowing with popcorn, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:05.997145Z"
+  },
+  "base-tamal": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. an unwrapped Colombian tamal on open green banana leaves showing yellow corn dough with pork, chicken and carrot, top-down, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:13:52.924763+00:00"
+  },
+  "base-natilla": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a white plate with four creamy beige natilla custard squares dusted with cinnamon, top-down, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:13:57.581597+00:00"
+  },
+  "base-arepa": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a single thick round Colombian white corn arepa with dark grill marks, split open with melted white cheese inside, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:14:01.457323+00:00"
+  },
+  "base-papas": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a paper cone full of crispy golden french fries, centered, isolated on a flat solid cobalt blue background.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:19.669458Z"
+  },
+  "ing-pina": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a few fresh juicy golden pineapple chunks, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:22.619775Z"
+  },
+  "ing-aji": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small round terracotta bowl of green Colombian aji picante sauce with chopped cilantro, onion and red chili, top-down, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:26.831547Z"
+  },
+  "ing-limon": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. two halves of a juicy green lime, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:29.945953Z"
+  },
+  "ing-queso": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a thick slice of fresh white Colombian farmer cheese, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:32.817763Z"
+  },
+  "ing-papitas": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small pile of crushed crispy potato chip shards, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:36.544253Z"
+  },
+  "ing-bocadillo": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a few cubes of deep red guava paste bocadillo, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:43.035246Z"
+  },
+  "ing-salsa-rosada": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small round white ceramic ramekin filled to the top with smooth pink salsa rosada sauce, top-down, nothing else around it, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:16:05.304621+00:00"
+  },
+  "ing-guacamole": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small white bowl of chunky green guacamole, top-down, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:53.532789Z"
+  },
+  "ing-pan": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a single crusty golden bread roll, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:05:56.765918Z"
+  },
+  "ing-bunuelo": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. two round golden Colombian bunuelos cheese fritters, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:06:02.634466Z"
+  },
+  "ing-arequipe": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small glass jar full of glossy brown caramel dulce de leche with a spoon, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:14:05.985405+00:00"
+  },
+  "ing-hogao": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small white bowl of chunky red Colombian hogao sauce made of tomato and scallions, top-down, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:14:06.391398+00:00"
+  },
+  "ing-codorniz": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. three peeled boiled quail eggs, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:06:13.262424Z"
+  },
+  "ing-maiz": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small pile of sweet yellow corn kernels, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:06:16.341955Z"
+  },
+  "ing-caramelo": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small pile of shiny caramel coated popcorn, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:06:20.376698Z"
+  },
+  "ing-sal": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small pile of white buttery salted popcorn with coarse salt flakes, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:06:26.406556Z"
+  },
+  "ing-mantequilla": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small square pat of melting yellow butter, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:06:29.245764Z"
+  },
+  "ing-chocolate": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a white ceramic cup of hot chocolate with foam, side view, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:06:32.205624Z"
+  },
+  "ing-tocineta": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. three strips of crispy bacon, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:06:35.970268Z"
+  },
+  "ing-ensalada": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a small pile of fresh shredded cabbage and carrot coleslaw, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:06:37.635721Z"
+  },
+  "hero-hamburguesa-huevo": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a tall gourmet cheeseburger with crispy bacon, topped with an egg with a glossy golden yolk, toasted sesame bun, eye-level side angle.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:12:25.664240+00:00"
+  },
+  "hero-papas": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a red paper tray of crispy golden french fries and small yellow Colombian potatoes, with little cups of pink sauce and green aji, three-quarter angle.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:13:06.196033+00:00"
+  },
+  "hero-picada": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. a large wooden board with a Colombian picada: sliced chorizo sausages, crispy pork belly, small yellow potatoes, green plantain chips, small corn arepas and lime wedges, top-down.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1344,
+    "height": 768,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:12:18.446356+00:00"
+  },
+  "ing-huevo": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. one cooked egg sunny side up with a glossy golden yolk, top-down, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T20:12:29.965748+00:00"
+  },
+  "ing-maduro": {
+    "prompt": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling. four thick diagonal-cut slices of ripe sweet plantain, caramelized deep amber and dark brown with a glossy sticky surface and visible fibrous texture, slices overlapping casually, isolated on a flat solid cobalt blue background, centered.",
+    "model": "black-forest-labs/flux.1-schnell",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "generated_at": "2026-12-03T21:09:46.787538+00:00"
+  }
+}

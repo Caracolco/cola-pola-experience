@@ -1,0 +1,327 @@
+{
+  "model": "black-forest-labs/flux.1-schnell",
+  "endpoint": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.1-schnell",
+  "style": "Editorial advertising food photograph, direct hard flash with crisp short shadows, seamless deep cobalt blue paper backdrop, vivid saturated colors, ultra sharp, appetizing, premium magazine styling",
+  "images": [
+    {
+      "id": "hero-pizza-pina",
+      "w": 1344,
+      "h": 768,
+      "subject": "a whole Hawaiian pizza with golden pineapple chunks, ham and bubbling mozzarella, one slice pulled away with a cheese stretch, three-quarter angle"
+    },
+    {
+      "id": "hero-empanadas-aji",
+      "w": 1344,
+      "h": 768,
+      "subject": "Colombian golden crispy corn empanadas piled on brown paper, next to a small clay bowl of green aji picante sauce with chopped cilantro and onion, lime wedges, three-quarter angle"
+    },
+    {
+      "id": "hero-hamburguesa-huevo",
+      "w": 1344,
+      "h": 768,
+      "subject": "a tall gourmet cheeseburger with crispy bacon, topped with an egg with a glossy golden yolk, toasted sesame bun, eye-level side angle"
+    },
+    {
+      "id": "hero-perro-caliente",
+      "w": 1344,
+      "h": 768,
+      "subject": "a loaded Colombian hot dog topped with crushed potato chips, quail eggs, melted cheese, pineapple sauce and pink sauce zigzags, side angle"
+    },
+    {
+      "id": "hero-chicharron-limon",
+      "w": 1344,
+      "h": 768,
+      "subject": "three large pieces of crispy golden Colombian chicharron pork belly with puffy blistered crackling skin and visible meat layers on a small wooden board, two halved green limes, coarse salt flakes, clean uncluttered composition with empty blue backdrop behind, three-quarter angle"
+    },
+    {
+      "id": "hero-crispetas",
+      "w": 1344,
+      "h": 768,
+      "subject": "two paper cups of popcorn side by side, one with shiny caramel coated popcorn and one with buttery salted white popcorn, kernels spilling, eye level"
+    },
+    {
+      "id": "hero-tamal-pan",
+      "w": 1344,
+      "h": 768,
+      "subject": "an unwrapped Colombian tamal on a plate over green banana leaves, showing yellow corn dough with chunks of pork, chicken, carrot and egg inside, a crusty bread roll and a cup of hot chocolate beside it, top-down"
+    },
+    {
+      "id": "hero-natilla-bunuelo",
+      "w": 1344,
+      "h": 768,
+      "subject": "a basket of golden round fluffy Colombian bunuelos cheese fritter balls next to a plate of creamy beige natilla custard squares dusted with cinnamon, top-down"
+    },
+    {
+      "id": "hero-arepa-queso",
+      "w": 1344,
+      "h": 768,
+      "subject": "a thick round Colombian white corn arepa with grill marks, cut open horizontally and stuffed with stretchy melted white cheese, a pat of butter melting on top, on a small plate, three-quarter angle"
+    },
+    {
+      "id": "hero-papas",
+      "w": 1344,
+      "h": 768,
+      "subject": "a red paper tray of crispy golden french fries and small yellow Colombian potatoes, with little cups of pink sauce and green aji, three-quarter angle"
+    },
+    {
+      "id": "hero-picada",
+      "w": 1344,
+      "h": 768,
+      "subject": "a large wooden board with a Colombian picada: sliced chorizo sausages, crispy pork belly, small yellow potatoes, green plantain chips, small corn arepas and lime wedges, top-down"
+    },
+    {
+      "id": "hero-snacks",
+      "w": 1344,
+      "h": 768,
+      "subject": "an abundant spread of Colombian snacks: plantain chips, roasted peanuts, potato chips, cheese puffs and chicharrones in small bowls, top-down"
+    },
+    {
+      "id": "hero-bandeja-misteriosa",
+      "w": 1344,
+      "h": 768,
+      "subject": "a shiny chrome metal restaurant dome lid, completely opaque with a mirror-like reflective silver surface and a round knob on top, resting closed on a silver tray, dramatic spotlight, eye level"
+    },
+    {
+      "id": "hero-cabina",
+      "w": 1344,
+      "h": 768,
+      "subject": "an empty modern radio broadcast studio desk with two professional broadcast microphones on boom arms, studio headphones, mixing console with glowing buttons, warm yellow and cobalt blue lighting, eye level"
+    },
+    {
+      "id": "hero-venda",
+      "w": 1344,
+      "h": 768,
+      "subject": "a bright yellow satin blindfold lying next to a small plate with three mystery bites covered by a napkin, top-down"
+    },
+    {
+      "id": "hero-mesa-debate",
+      "w": 1344,
+      "h": 768,
+      "subject": "a festive table seen from above covered with many Colombian dishes: pizza slices, empanadas, burgers, hot dogs, chicharron, arepas, popcorn and fries, top-down flat lay"
+    },
+    {
+      "id": "base-pizza",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a single whole pizza margherita with mozzarella and basil, perfectly top-down, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "base-hamburguesa",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a single classic cheeseburger with lettuce and tomato, front view, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "base-empanada",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "three golden crispy half-moon shaped Colombian corn empanadas arranged in a fan, top-down, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "base-perro",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a single plain hot dog in a soft bun with sausage, three-quarter view, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "base-chicharron",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a few crispy golden Colombian chicharron pork belly pieces with puffy crackling skin, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "base-crispetas",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a red and white striped paper cup overflowing with popcorn, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "base-tamal",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "an unwrapped Colombian tamal on open green banana leaves showing yellow corn dough with pork, chicken and carrot, top-down, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "base-natilla",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a white plate with four creamy beige natilla custard squares dusted with cinnamon, top-down, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "base-arepa",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a single thick round Colombian white corn arepa with dark grill marks, split open with melted white cheese inside, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "base-papas",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a paper cone full of crispy golden french fries, centered, isolated on a flat solid cobalt blue background"
+    },
+    {
+      "id": "ing-pina",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a few fresh juicy golden pineapple chunks, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-huevo",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "one cooked egg sunny side up with a glossy golden yolk, top-down, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-aji",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small round terracotta bowl of green Colombian aji picante sauce with chopped cilantro, onion and red chili, top-down, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-limon",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "two halves of a juicy green lime, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-queso",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a thick slice of fresh white Colombian farmer cheese, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-papitas",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small pile of crushed crispy potato chip shards, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-maduro",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "four thick diagonal-cut slices of ripe sweet plantain, caramelized deep amber and dark brown with a glossy sticky surface and visible fibrous texture, slices overlapping casually, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-bocadillo",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a few cubes of deep red guava paste bocadillo, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-salsa-rosada",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small round white ceramic ramekin filled to the top with smooth pink salsa rosada sauce, top-down, nothing else around it, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-guacamole",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small white bowl of chunky green guacamole, top-down, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-pan",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a single crusty golden bread roll, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-bunuelo",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "two round golden Colombian bunuelos cheese fritters, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-arequipe",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small glass jar full of glossy brown caramel dulce de leche with a spoon, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-hogao",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small white bowl of chunky red Colombian hogao sauce made of tomato and scallions, top-down, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-codorniz",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "three peeled boiled quail eggs, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-maiz",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small pile of sweet yellow corn kernels, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-caramelo",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small pile of shiny caramel coated popcorn, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-sal",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small pile of white buttery salted popcorn with coarse salt flakes, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-mantequilla",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small square pat of melting yellow butter, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-chocolate",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a white ceramic cup of hot chocolate with foam, side view, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-tocineta",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "three strips of crispy bacon, isolated on a flat solid cobalt blue background, centered"
+    },
+    {
+      "id": "ing-ensalada",
+      "w": 1024,
+      "h": 1024,
+      "cut": true,
+      "subject": "a small pile of fresh shredded cabbage and carrot coleslaw, isolated on a flat solid cobalt blue background, centered"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# dependencias y salidas
+node_modules/
+video/node_modules/
+dist/
+video/out/
+*.tsbuildinfo
+playwright-report/
+test-results/
+blob-report/
+lighthouse/*.html
+__pycache__/
+*.pyc
+
+# secretos y entornos locales: nunca al repo
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.dev.vars
+backend/votes-worker/wrangler.toml
+backend/votes-worker/.wrangler/
+
+# sistema
+.DS_Store
+Thumbs.db
+*.log

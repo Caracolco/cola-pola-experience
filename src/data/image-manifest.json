@@ -1,0 +1,623 @@
+{
+  "hero-arepa-queso": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-bandeja-misteriosa": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-cabina": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-chicharron-limon": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-crispetas": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-empanadas-aji": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-hamburguesa-huevo": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-mesa-debate": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-natilla-bunuelo": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-papas": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-perro-caliente": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-picada": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-pizza-pina": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-snacks": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-tamal-pan": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "hero-venda": {
+    "kind": "photo",
+    "widths": [
+      480,
+      960,
+      1344
+    ],
+    "w": 1344,
+    "h": 768
+  },
+  "base-arepa": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512,
+      691
+    ],
+    "w": 691,
+    "h": 687
+  },
+  "base-chicharron": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512,
+      804
+    ],
+    "w": 804,
+    "h": 397
+  },
+  "base-crispetas": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512,
+      600
+    ],
+    "w": 600,
+    "h": 682
+  },
+  "base-empanada": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512,
+      637
+    ],
+    "w": 637,
+    "h": 727
+  },
+  "base-hamburguesa": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512,
+      618
+    ],
+    "w": 618,
+    "h": 609
+  },
+  "base-natilla": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512,
+      676
+    ],
+    "w": 676,
+    "h": 671
+  },
+  "base-papas": {
+    "kind": "cut",
+    "widths": [
+      256,
+      423
+    ],
+    "w": 423,
+    "h": 584
+  },
+  "base-perro": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512,
+      661
+    ],
+    "w": 661,
+    "h": 282
+  },
+  "base-pizza": {
+    "kind": "cut",
+    "widths": [
+      256,
+      506
+    ],
+    "w": 506,
+    "h": 501
+  },
+  "base-tamal": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512,
+      681
+    ],
+    "w": 681,
+    "h": 758
+  },
+  "cloche": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512,
+      900
+    ],
+    "w": 956,
+    "h": 652
+  },
+  "ing-aji": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 558,
+    "h": 547
+  },
+  "ing-arequipe": {
+    "kind": "cut",
+    "widths": [
+      256,
+      298
+    ],
+    "w": 298,
+    "h": 451
+  },
+  "ing-bocadillo": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 952,
+    "h": 559
+  },
+  "ing-bunuelo": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 761,
+    "h": 422
+  },
+  "ing-caramelo": {
+    "kind": "cut",
+    "widths": [
+      256,
+      389
+    ],
+    "w": 389,
+    "h": 378
+  },
+  "ing-chocolate": {
+    "kind": "cut",
+    "widths": [
+      256,
+      474
+    ],
+    "w": 474,
+    "h": 393
+  },
+  "ing-codorniz": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 818,
+    "h": 360
+  },
+  "ing-ensalada": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 917,
+    "h": 789
+  },
+  "ing-guacamole": {
+    "kind": "cut",
+    "widths": [
+      256,
+      377
+    ],
+    "w": 377,
+    "h": 375
+  },
+  "ing-hogao": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 535,
+    "h": 529
+  },
+  "ing-huevo": {
+    "kind": "cut",
+    "widths": [
+      256,
+      362
+    ],
+    "w": 362,
+    "h": 333
+  },
+  "ing-limon": {
+    "kind": "cut",
+    "widths": [
+      256,
+      379
+    ],
+    "w": 379,
+    "h": 361
+  },
+  "ing-maduro": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 627,
+    "h": 921
+  },
+  "ing-maiz": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 885,
+    "h": 506
+  },
+  "ing-mantequilla": {
+    "kind": "cut",
+    "widths": [
+      256
+    ],
+    "w": 270,
+    "h": 237
+  },
+  "ing-pan": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 743,
+    "h": 460
+  },
+  "ing-papitas": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 571,
+    "h": 524
+  },
+  "ing-pina": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 672,
+    "h": 341
+  },
+  "ing-queso": {
+    "kind": "cut",
+    "widths": [
+      256,
+      506
+    ],
+    "w": 506,
+    "h": 414
+  },
+  "ing-sal": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 842,
+    "h": 317
+  },
+  "ing-salsa-rosada": {
+    "kind": "cut",
+    "widths": [
+      256,
+      483
+    ],
+    "w": 483,
+    "h": 480
+  },
+  "ing-tocineta": {
+    "kind": "cut",
+    "widths": [
+      256,
+      512
+    ],
+    "w": 812,
+    "h": 454
+  },
+  "lata": {
+    "kind": "brand",
+    "widths": [
+      480,
+      900,
+      1328
+    ],
+    "w": 1328,
+    "h": 2208
+  },
+  "logo-colapola": {
+    "kind": "brand",
+    "widths": [
+      320,
+      824
+    ],
+    "w": 824,
+    "h": 560
+  },
+  "logo-prisa-blanco": {
+    "kind": "brand",
+    "widths": [
+      480,
+      1200
+    ],
+    "w": 2236,
+    "h": 734
+  },
+  "logo-prisa-color": {
+    "kind": "brand",
+    "widths": [
+      480,
+      1200
+    ],
+    "w": 1620,
+    "h": 536
+  },
+  "logo-los40": {
+    "kind": "brand",
+    "widths": [
+      472
+    ],
+    "w": 472,
+    "h": 260
+  },
+  "logo-radioacktiva": {
+    "kind": "brand",
+    "widths": [
+      668
+    ],
+    "w": 668,
+    "h": 256
+  },
+  "logo-tropicana": {
+    "kind": "brand",
+    "widths": [
+      732
+    ],
+    "w": 732,
+    "h": 192
+  },
+  "doodle-papas": {
+    "kind": "doodle",
+    "widths": [
+      400,
+      800
+    ],
+    "w": 1104,
+    "h": 1200
+  },
+  "doodle-hamburguesa": {
+    "kind": "doodle",
+    "widths": [
+      400,
+      800
+    ],
+    "w": 1192,
+    "h": 1084
+  },
+  "doodle-pollo": {
+    "kind": "doodle",
+    "widths": [
+      400,
+      800
+    ],
+    "w": 1256,
+    "h": 1436
+  },
+  "doodle-perro": {
+    "kind": "doodle",
+    "widths": [
+      400,
+      800
+    ],
+    "w": 872,
+    "h": 832
+  },
+  "doodle-taco": {
+    "kind": "doodle",
+    "widths": [
+      400,
+      800
+    ],
+    "w": 1412,
+    "h": 940
+  },
+  "doodle-pizza": {
+    "kind": "doodle",
+    "widths": [
+      400,
+      800
+    ],
+    "w": 1284,
+    "h": 1124
+  },
+  "pptx-amigas": {
+    "kind": "photo",
+    "widths": [
+      480,
+      981
+    ],
+    "w": 981,
+    "h": 719
+  },
+  "pptx-celular": {
+    "kind": "photo",
+    "widths": [
+      437
+    ],
+    "w": 437,
+    "h": 658
+  },
+  "pptx-cabina-1": {
+    "kind": "photo",
+    "widths": [
+      439
+    ],
+    "w": 439,
+    "h": 222
+  },
+  "pptx-cabina-2": {
+    "kind": "photo",
+    "widths": [
+      440
+    ],
+    "w": 440,
+    "h": 213
+  },
+  "pptx-cabina-3": {
+    "kind": "photo",
+    "widths": [
+      440
+    ],
+    "w": 444,
+    "h": 208
+  }
+}

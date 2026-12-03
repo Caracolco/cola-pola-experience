@@ -1,0 +1,82 @@
+{
+  "voice": "em_alex",
+  "lang": "es-419",
+  "speed": 1.04,
+  "note": "Locución sintética temporal (scratch) generada con Kokoro-82M (Apache-2.0). Reemplazar por locutor profesional colombiano antes de cualquier uso público.",
+  "lines": [
+    {
+      "id": "l01a",
+      "tts": "¿La pizza lleva piña?",
+      "sub": "¿La pizza lleva piña?"
+    },
+    {
+      "id": "l01b",
+      "tts": "¿La empanada va con ají?",
+      "sub": "¿La empanada va con ají?"
+    },
+    {
+      "id": "l02a",
+      "tts": "En Colombia, todos tenemos una combinación perfecta.",
+      "sub": "En Colombia, todos tenemos una combinación perfecta."
+    },
+    {
+      "id": "l02b",
+      "tts": "Y todos la defendemos.",
+      "sub": "Y todos la defendemos."
+    },
+    {
+      "id": "l03a",
+      "tts": "Por eso, Cola y Pola, y Prisa Media, presentan:",
+      "sub": "Por eso, Cola & Pola y PRISA Media presentan:"
+    },
+    {
+      "id": "l03b",
+      "tts": "La combinación perfecta, a nuestra manera.",
+      "sub": "La combinación perfecta, a nuestra manera."
+    },
+    {
+      "id": "l04",
+      "tts": "Una experiencia que convierte las combinaciones de nuestra audiencia adulta en protagonistas de la conversación.",
+      "sub": "Una experiencia que convierte las combinaciones de nuestra audiencia adulta en protagonistas de la conversación.",
+      "speed": 1.06
+    },
+    {
+      "id": "l05a",
+      "tts": "Los talentos las ponen sobre la mesa, las debaten, y entregan su veredicto:",
+      "sub": "Los talentos las ponen sobre la mesa, las debaten y entregan su veredicto:"
+    },
+    {
+      "id": "l05b",
+      "tts": "¿perfecta?",
+      "sub": "perfecta"
+    },
+    {
+      "id": "l05c",
+      "tts": "¿o completamente impresentable?",
+      "sub": "o completamente impresentable."
+    },
+    {
+      "id": "l06",
+      "tts": "Y las más polémicas llegan a cabina para una prueba a ciegas.",
+      "sub": "Y las más polémicas llegan a cabina para una prueba a ciegas."
+    },
+    {
+      "id": "l07a",
+      "tts": "Diferentes gustos.",
+      "sub": "Diferentes gustos.",
+      "speed": 1.1
+    },
+    {
+      "id": "l07b",
+      "tts": "Una gran conversación.",
+      "sub": "Una gran conversación.",
+      "speed": 1.1
+    },
+    {
+      "id": "l07c",
+      "tts": "Cola y Pola, y Prisa Media.",
+      "sub": "Cola & Pola y PRISA Media.",
+      "speed": 1.1
+    }
+  ]
+}

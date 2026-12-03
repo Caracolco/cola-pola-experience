@@ -1,0 +1,51 @@
+# Despliegue a GitHub Pages — SOLO MANUAL.
+# El contenido es una propuesta confidencial de PRISA Media Colombia. No ejecutar este workflow
+# hasta contar con autorización expresa de divulgación (ver README, sección "Confidencialidad").
+# Nota: en repositorios privados, un sitio de Pages es PÚBLICO salvo en GitHub Enterprise Cloud
+# con "visibilidad privada de Pages" (control de acceso). Verificar antes de ejecutar.
+name: Deploy GitHub Pages (manual, requiere autorización)
+
+on:
+  workflow_dispatch:
+    inputs:
+      authorized:
+        description: 'Confirmo que existe autorización expresa para publicar este contenido (escribe PUBLICAR)'
+        required: true
+        default: 'no'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: ${{ github.event.inputs.authorized == 'PUBLICAR' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck && npm test
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
