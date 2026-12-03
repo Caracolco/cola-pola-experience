@@ -71,7 +71,7 @@ export function PresenterHUD() {
     } else {
       const prev = [...beats].reverse().find((b) => b.top < y - 8);
       if (prev) scrollToY(prev.top, again(prev));
-      else scrollToY(0);
+      else scrollToY(0, () => 0);
     }
   }, []);
 
@@ -105,7 +105,8 @@ export function PresenterHUD() {
         step(-1);
       } else if (k === 'Home') {
         e.preventDefault();
-        scrollToY(0);
+        // con destino de reasentamiento: si un refresh de ScrollTrigger corta el desplazamiento suave, se completa
+        scrollToY(0, () => 0);
       } else if (k === 'End') {
         e.preventDefault();
         goToChapter('cierre');
