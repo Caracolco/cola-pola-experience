@@ -12,6 +12,7 @@ export function RoomVote() {
   const total = t.perfecta + t.impresentable;
   const pct = (n: number) => (total ? Math.round((n / total) * 100) : 0);
   const transport = votes();
+  const isFile = window.location.protocol === 'file:';
   const isLocalHost = /^(localhost|127\.|192\.168\.|10\.)/.test(window.location.hostname);
 
   return (
@@ -50,6 +51,7 @@ export function RoomVote() {
         <div className="roomvote__qrs">
           <QRCode value={siteUrl('#votar', `poll=${poll}`)} label="Votar desde el celular" size={176} />
           <QRCode value={siteUrl('')} label="Abrir la experiencia" size={176} />
+          {isFile && <p className="roomvote__warn">Demo abierta como archivo: estos QR no abren en otros dispositivos.</p>}
           {isLocalHost && <p className="roomvote__warn">Estás en un entorno local: el QR solo funciona en la misma red.</p>}
         </div>
       </div>

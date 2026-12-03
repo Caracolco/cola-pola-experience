@@ -12,7 +12,8 @@
     "test": "vitest run",
     "test:e2e": "playwright test --trace off",
     "assets": "node scripts/optimize-images.mjs",
-    "qr": "node scripts/make-qr.mjs"
+    "qr": "node scripts/make-qr.mjs",
+    "demo:offline": "npm run build && node scripts/build-offline.mjs"
   },
   "dependencies": {
     "@fontsource-variable/anybody": "^5.3.0",

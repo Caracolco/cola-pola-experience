@@ -124,7 +124,11 @@ export function Tribunal() {
       const blob = await renderPoster(combo, verdict, format);
       setPoster({ url: URL.createObjectURL(blob), blob, format });
     } catch {
-      setMsg('No pudimos generar la pieza en este navegador. Intenta de nuevo o usa otro navegador.');
+      setMsg(
+        window.location.protocol === 'file:'
+          ? 'Abierta como archivo, el navegador no deja exportar la pieza. Para descargarla, abre la demo con un servidor local (ver LEEME).'
+          : 'No pudimos generar la pieza en este navegador. Intenta de nuevo o usa otro navegador.',
+      );
     } finally {
       setBusy(false);
     }

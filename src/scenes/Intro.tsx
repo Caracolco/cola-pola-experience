@@ -127,7 +127,10 @@ export function Intro({ ready }: { ready: boolean }) {
         <div className="intro__canwrap">
           <div className="intro__can">
             <Cut id="lata" alt="" sizes="(max-width: 700px) 60vw, 34vw" eager className="intro__canimg" />
-            <span className="intro__shine" style={{ ['--can-mask' as string]: `url(${img('brand/lata-900.webp')})` }} />
+            {/* la máscara CSS no carga desde file:// (demo de doble clic): ahí se omite el barrido de luz */}
+            {window.location.protocol !== 'file:' && (
+              <span className="intro__shine" style={{ ['--can-mask' as string]: `url(${img('brand/lata-900.webp')})` }} />
+            )}
           </div>
           <span className="intro__floor" />
         </div>

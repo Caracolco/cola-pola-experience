@@ -37,6 +37,14 @@ npm run build        # tsc + build de producción en dist/ (rutas relativas)
 npm run preview      # sirve dist/ en http://localhost:4173
 ```
 
+### Demo con doble clic (sin servidor ni instalaciones)
+
+```bash
+npm run demo:offline
+```
+
+Genera la carpeta `cola-pola-demo/`: el JS, el CSS y las fuentes van incrustados en `index.html`, que se abre con doble clic. Se comprime y se envía, e incluye un `LEEME.txt`. Abierta como archivo, la pieza descargable del Tribunal, los subtítulos del video y los QR requieren un servidor local; la interfaz lo indica. Verificación: `node scripts/check-offline.mjs <carpeta>`.
+
 Modos y rutas útiles:
 
 - `?modo=presentacion` abre directamente el modo presentación.
