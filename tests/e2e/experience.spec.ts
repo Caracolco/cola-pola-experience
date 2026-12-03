@@ -16,7 +16,7 @@ function watch(page: Page) {
   page.on('pageerror', (e) => problems.push(`pageerror: ${e.message}`));
   page.on('response', (r) => {
     const u = new URL(r.url());
-    if (u.hostname === 'localhost' && r.status() >= 400) problems.push(`${r.status()} ${u.pathname}`);
+    if (u.origin === new URL(page.url()).origin && r.status() >= 400) problems.push(`${r.status()} ${u.pathname}`);
   });
   return problems;
 }
@@ -113,11 +113,20 @@ test.describe('experiencia', () => {
         if (!a.href.startsWith('blob:') && !a.getAttribute('href')!.startsWith('#')) out.add(a.href);
       });
       document.querySelectorAll<HTMLImageElement>('img').forEach((i) => i.currentSrc && !i.currentSrc.startsWith('blob:') && out.add(i.currentSrc));
+      // imágenes de CSS (máscara del brillo de la lata, fondos): un url() relativo mal resuelto da 404 en Pages
+      document.querySelectorAll<HTMLElement>('*').forEach((el) => {
+        const cs = getComputedStyle(el);
+        for (const v of [cs.backgroundImage, cs.maskImage, cs.getPropertyValue('-webkit-mask-image')])
+          for (const m of v.matchAll(/url\("?([^")]+)"?\)/g)) if (!m[1].startsWith('data:')) out.add(m[1]);
+      });
       return [...out];
     });
-    for (const u of urls.filter((u) => u.startsWith('http://localhost'))) {
+    const origin = new URL(page.url()).origin;
+    for (const u of urls.filter((u) => u.startsWith(origin))) {
       const r = await page.request.get(u);
       expect(r.status(), u).toBe(200);
+      // el servidor local devuelve index.html (200) para rutas inexistentes: exigir el tipo correcto
+      if (/\.(webp|png|jpg|avif)$/.test(new URL(u).pathname)) expect(r.headers()['content-type'], u).toMatch(/^image\//);
     }
     const broken = await page.evaluate(() =>
       [...document.querySelectorAll('img')].filter((i) => i.complete && i.currentSrc && i.naturalWidth === 0).map((i) => i.currentSrc),

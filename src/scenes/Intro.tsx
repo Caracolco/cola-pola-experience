@@ -129,7 +129,8 @@ export function Intro({ ready }: { ready: boolean }) {
             <Cut id="lata" alt="" sizes="(max-width: 700px) 60vw, 34vw" eager className="intro__canimg" />
             {/* la máscara CSS no carga desde file:// (demo de doble clic): ahí se omite el barrido de luz */}
             {window.location.protocol !== 'file:' && (
-              <span className="intro__shine" style={{ ['--can-mask' as string]: `url(${img('brand/lata-900.webp')})` }} />
+              // URL absoluta: un url() relativo dentro de una variable CSS se resuelve contra la carpeta del CSS (assets/), no del sitio
+              <span className="intro__shine" style={{ ['--can-mask' as string]: `url("${new URL(img('brand/lata-900.webp'), document.baseURI).href}")` }} />
             )}
           </div>
           <span className="intro__floor" />
