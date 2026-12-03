@@ -17,6 +17,8 @@ export default defineConfig({
     trace: 'off',
     locale: 'es-CO',
     timezoneId: 'America/Bogota',
+    // contra un sitio remoto detrás de un proxy corporativo, las peticiones directas de las pruebas también usan el proxy
+    ...(BASE_URL && process.env.HTTPS_PROXY ? { proxy: { server: process.env.HTTPS_PROXY } } : {}),
   },
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 } } },

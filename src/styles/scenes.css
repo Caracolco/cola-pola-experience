@@ -257,7 +257,8 @@
   inset: 0;
   -webkit-mask: var(--can-mask) center / contain no-repeat;
   mask: var(--can-mask) center / contain no-repeat;
-  background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 0.55) 46%, rgb(255 255 255 / 0.1) 54%, transparent 64%);
+  /* la máscara queda fija sobre la silueta de la lata; lo que viaja es el degradado (background-position) */
+  background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 0.55) 46%, rgb(255 255 255 / 0.1) 54%, transparent 64%) 100% 0 / 250% 100% no-repeat;
   mix-blend-mode: screen;
   pointer-events: none;
 }

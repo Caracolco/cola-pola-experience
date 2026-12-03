@@ -20,12 +20,12 @@
 | Backend de votación en tiempo real (Cloudflare Worker con Durable Object) | Solo código de referencia, **no desplegado** |
 | Spot de 45 s | 16:9 y 9:16, 30 fps, subtítulos VTT/SRT, leyendas legales y fuente editable en Remotion |
 | CI | GitHub Actions: tipos, unitarias, build y Playwright |
-| Despliegue a Pages | Manual, con la confirmación `PUBLICAR` |
+| Despliegue a Pages | Publicado y verificado en https://caracolco.github.io/cola-pola-experience/; se actualiza con cada push a `main` |
 
 ## Limitaciones conocidas
 
 - **Votación entre dispositivos.** No existe. La votación sincroniza solo las pestañas de un mismo navegador. Los celulares del público necesitan el backend opcional, que no está desplegado, y la interfaz no simula lo contrario.
-- **Publicación.** No hay URL pública. La propuesta es confidencial y la publicación espera autorización expresa (ver `docs/PUBLICACION.md`). Por eso el QR impreso no existe todavía: se genera con `npm run qr -- <url>` cuando haya una URL real.
+- **Publicación.** El sitio está en GitHub Pages desde el 3 de diciembre de 2026, con autorización expresa: https://caracolco.github.io/cola-pola-experience/. Pages no tiene control de acceso, así que cualquiera con el enlace puede verlo; los buscadores no lo indexan.
 - **Recursos de marca.** Logos y lata provienen del PPTX, ampliados con EDSR ×4. Faltan los vectores oficiales y el packshot en alta.
 - **Locución.** La del spot es temporal y sintética (Kokoro, voz de catálogo, no clonada). Debe reemplazarla un locutor profesional.
 - **Música y efectos.** Son originales, sintetizados para el proyecto, y funcionales. Una versión de producción pediría música compuesta o licenciada.
@@ -36,7 +36,7 @@
 
 ## Pendientes antes de una campaña pública
 
-1. Autorización de divulgación de PRISA Media y del anunciante.
+1. Autorización del anunciante para cualquier uso público fuera de esta demostración. La publicación de la demo quedó autorizada el 3 de diciembre de 2026.
 2. Revisión jurídica de las leyendas y de las mecánicas de participación.
 3. Recursos oficiales de marca en alta resolución o vector.
 4. Locutor y música definitivos.

@@ -68,10 +68,10 @@ export function Intro({ ready }: { ready: boolean }) {
         .from('.intro__doodle', { scale: 0.3, opacity: 0, rotate: (i) => (i % 2 ? 30 : -30), stagger: 0.06, duration: 1.2 }, 0.25)
         .from('.intro__line', { yPercent: 110, duration: 1.1, stagger: 0.09 }, 0.35)
         .from('.intro__lede, .intro__actions, .intro__vote, .intro__cue', { y: 24, opacity: 0, stagger: 0.08, duration: 0.9 }, 0.9)
-        .fromTo('.intro__shine', { xPercent: -140 }, { xPercent: 140, duration: 1.6, ease: 'power2.inOut' }, 0.8);
+        .fromTo('.intro__shine', { backgroundPosition: '100% 0%' }, { backgroundPosition: '0% 0%', duration: 1.6, ease: 'power2.inOut' }, 0.8);
 
       // brillo periódico sobre la lata (máscara con la silueta real de la lata)
-      gsap.to('.intro__shine', { xPercent: 140, startAt: { xPercent: -140 }, duration: 1.8, ease: 'power2.inOut', repeat: -1, repeatDelay: 4.2, delay: 3 });
+      gsap.fromTo('.intro__shine', { backgroundPosition: '100% 0%' }, { backgroundPosition: '0% 0%', duration: 1.8, ease: 'power2.inOut', repeat: -1, repeatDelay: 4.2, delay: 3, immediateRender: false });
 
       // salida con el scroll: la lata sube y se aleja hacia el debate
       gsap.to('.intro__stage', {

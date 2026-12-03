@@ -4,11 +4,12 @@
 
 **Publicación autorizada** expresamente por el responsable del proyecto el 3 de diciembre de 2026. Se eligió repositorio público con GitHub Pages:
 
-- URL prevista: `https://caracolco.github.io/cola-pola-experience/`.
+- **URL publicada y verificada:** https://caracolco.github.io/cola-pola-experience/. Las 29 pruebas e2e pasaron contra el sitio publicado, en escritorio y móvil.
+- QR imprimibles en `docs/qr/`: sitio, modo presentación, votar y Tribunal.
 - El sitio mantiene `noindex` y `robots.txt` con `Disallow: /`: no aparece en buscadores, pero cualquiera con el enlace puede verlo.
 - `deploy-pages.yml` despliega en cada push a `main` y también se puede lanzar a mano.
 
-Requisitos que solo puede cumplir el dueño del repositorio:
+El dueño del repositorio ya hizo los dos ajustes que solo él puede hacer:
 
 1. *Settings → Danger Zone → Change visibility → Public*.
 2. *Settings → Pages → Source: GitHub Actions*.

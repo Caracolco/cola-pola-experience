@@ -2,7 +2,9 @@
 
 Experiencia comercial inmersiva construida a partir de la propuesta de PRISA Media Colombia para Cola & Pola. Es un micrositio que se recorre con el scroll en 8 escenas. Incluye la demo interactiva **El Tribunal del Sabor**, un **modo presentación** para TV o proyector con votación de sala y un **spot de 45 s** en versión horizontal y vertical.
 
-> **Confidencial.** El PowerPoint original contiene una cláusula expresa de propiedad y confidencialidad de PRISA Media Colombia. Este repositorio debe ser **privado** y el sitio **no se publica** sin autorización expresa de divulgación. Ver [docs/PUBLICACION.md](docs/PUBLICACION.md).
+**Sitio publicado:** https://caracolco.github.io/cola-pola-experience/ · modo presentación: https://caracolco.github.io/cola-pola-experience/?modo=presentacion
+
+> **Publicación autorizada** por el responsable del proyecto el 3 de diciembre de 2026: repositorio público y GitHub Pages. La propuesta original de PRISA Media Colombia tiene una cláusula de confidencialidad. El sitio está fuera de los buscadores (`noindex` y `robots.txt`), pero cualquiera con el enlace puede verlo. Ver [docs/PUBLICACION.md](docs/PUBLICACION.md).
 >
 > **Separación de planos.** Esto es (1) una *propuesta comercial* y (2) una *demostración tecnológica*. **No es una campaña pública.**
 > - Ninguna emisora se da por contratada: LOS40 es la opción inicial; Radioacktiva y Tropicana son alternativas explorables.
@@ -18,7 +20,7 @@ Experiencia comercial inmersiva construida a partir de la propuesta de PRISA Med
 | Backend opcional de votación en tiempo real (**no desplegado**) | `backend/votes-worker/` · [docs/VOTACION_TIEMPO_REAL.md](docs/VOTACION_TIEMPO_REAL.md) |
 | Spot 45 s 16:9 y 9:16 (MP4, pósteres, VTT/SRT) | `public/media/` |
 | Fuente editable del video (Remotion) | `video/` · [video/README.md](video/README.md) |
-| QR | Se genera en vivo desde la URL real (modo presentación y Tribunal). Para imprimir: `npm run qr -- <url-publicada>` |
+| QR | En vivo desde la URL real (modo presentación y Tribunal) e imprimibles en `docs/qr/` (sitio, presentación, votar, tribunal) |
 | Capturas escritorio, móvil y TV | `docs/screenshots/` |
 | Informe de pruebas | [docs/TEST_REPORT.md](docs/TEST_REPORT.md) |
 | Inventario de herramientas, skills y agentes | [docs/INVENTARIO.md](docs/INVENTARIO.md) |
@@ -95,6 +97,7 @@ node scripts/screenshots.mjs http://localhost:4173/ docs/screenshots
 ## CI/CD
 
 - `.github/workflows/ci.yml`: tipos, pruebas unitarias, build y Playwright en cada push o PR.
-- `.github/workflows/deploy-pages.yml`: despliegue a GitHub Pages **solo manual**. Exige escribir `PUBLICAR` como confirmación de que existe autorización. Ver [docs/PUBLICACION.md](docs/PUBLICACION.md) antes de usarlo.
+- `.github/workflows/deploy-pages.yml`: despliegue a GitHub Pages en cada push a `main`, con autorización registrada en [docs/PUBLICACION.md](docs/PUBLICACION.md). También se puede lanzar a mano.
+- Pruebas contra el sitio publicado: `BASE_URL=https://caracolco.github.io/cola-pola-experience/ npm run test:e2e`.
 
 Vite usa `base: './'`, de modo que el mismo build funciona en `https://<usuario>.github.io/cola-pola-experience/`, en un dominio propio o servido localmente.

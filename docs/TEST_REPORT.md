@@ -16,6 +16,25 @@ Fecha: 3 de diciembre de 2026. Entorno: build de producción servido con `vite p
 | Lighthouse escritorio | Rendimiento **100**, accesibilidad **100**, buenas prácticas **100**, SEO 58 (deliberado) |
 | Lighthouse móvil | Rendimiento **95**, accesibilidad **100**, buenas prácticas **100**, SEO 58 (deliberado) |
 
+## Verificación del sitio publicado
+
+URL: https://caracolco.github.io/cola-pola-experience/ (3 de diciembre de 2026)
+
+| Prueba | Resultado |
+|---|---|
+| E2E contra el sitio publicado (`BASE_URL=… npm run test:e2e`) | **29 de 29**, escritorio y móvil |
+| Lighthouse del sitio publicado, escritorio | Rendimiento **100**, accesibilidad **100**, buenas prácticas **100**. LCP 0,5 s |
+| Lighthouse del sitio publicado, móvil | Rendimiento **97**, accesibilidad **100**, buenas prácticas **100**. LCP 2,1 s |
+| SEO | 63, deliberado: `noindex` y `robots.txt` con `Disallow: /` |
+
+**Error encontrado y corregido al publicar:** la máscara del brillo de la lata usaba un `url()` relativo dentro de una variable CSS. En GitHub Pages se resolvía contra `/assets/` y daba 404 repetidos. El servidor local devolvía `index.html` con estado 200, por eso no aparecía en las pruebas locales.
+
+Correcciones:
+
+- La URL es ahora absoluta.
+- El brillo ya no se desborda de la silueta de la lata.
+- Las pruebas e2e revisan también las imágenes de CSS y exigen el tipo `image/*`, para que este caso no vuelva a pasar inadvertido.
+
 ## Cobertura E2E (`tests/e2e/experience.spec.ts`)
 
 - **Control de edad:** bloquea el contenido y persiste el consentimiento.
