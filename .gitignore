@@ -25,3 +25,4 @@ backend/votes-worker/.wrangler/
 .DS_Store
 Thumbs.db
 *.log
+*.zip
